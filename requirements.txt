@@ -1,0 +1,4 @@
+gtfs-realtime-bindings>=1.0.0
+pandas
+pydeck
+streamlit
