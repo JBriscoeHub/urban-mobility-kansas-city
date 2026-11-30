@@ -196,3 +196,9 @@ git status --short
 Keep API credentials out of commits, even in a private repository. If a
 credential is accidentally committed or shared, revoke it with Swiftly; deleting
 the file in a later commit does not remove it from Git history.
+
+## This is an Independent Computer Science Project
+This project is an independent project that I created with the help of python tools, AI Models, and API request that everything is still in the works or me making it much better in the future. So, some files might be empty for a reason as this project is to not be rushed.
+
+
+Author: JaVion Briscoe 3rd Year Computer Science Student @ University of Missouri Kansas-City
